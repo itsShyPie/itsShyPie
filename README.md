@@ -1,10 +1,10 @@
 ### Shahil Parbhoo Narsing
 
-Computer Science Honours student at the University of Pretoria, finishing in December 2026, with a BCom in
+I finished my Computer Science Honours at the University of Pretoria in December 2026, and have a BCom in
 Information Systems & Computer Science from UCT. I like working on both sides of a problem: understanding
 the process, then building the software.
 
-- **Now:** finishing my honours research on hand-designed vs evolved game-playing agents
+- **Honours research:** hand-designed vs evolved game-playing agents
 - **Before:** software engineering intern, then research fellow, at Agents Company (computer vision, OCR, local LLMs)
 - **Looking for:** a graduate software or ML role from January 2027
 
