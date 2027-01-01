@@ -14,6 +14,7 @@ the process, then building the software.
 |---|---|---|
 | [microRTS: designed vs evolved](https://github.com/itsShyPie/microRTS-designed-vs-evolved) | Honours research: a hand-designed real-time-strategy bot against genetic-programming bots, over 150 evolutionary runs | Java, genetic programming, statistics |
 | [Wardivers](https://github.com/itsShyPie/wardivers) | Co-op PvE shooter prototype on a custom Rust engine (showcase; source private) | Rust, wgpu, UDP networking |
+| [Live Subtitles](https://github.com/itsShyPie/live-subtitles) | Real-time subtitles for Teams calls or any audio on a Windows PC, transcribed locally with no GPU or cloud | Python, Whisper, Silero VAD |
 | [Network Performance Insights Platform](https://github.com/itsShyPie/network-performance-insights-platform) | Internet performance across Africa from M-Lab and RIPE Atlas: data pipeline, serverless APIs and a dashboard (capstone, team lead) | Python, BigQuery, Google Cloud, React |
 | [Insider threat detection](https://github.com/itsShyPie/insider-threat-detection) | Explainable ML: a Random Forest that flags risky employee activity and explains each decision in plain English, served as a Streamlit app | Python, scikit-learn, Streamlit, Docker |
 | [FLORES+ MT re-evaluation](https://github.com/itsShyPie/COS760-Group58-FLORES-MT-Evaluation) | How reference quality changes translation scores for Hausa, Northern Sotho, Xitsonga and isiZulu (group of 3) | Python, Transformers, BLEU / chrF / COMET |
